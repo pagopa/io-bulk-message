@@ -1,0 +1,6 @@
+{
+  "content": {
+    "subject": "Risoluzione problema tecnico",
+    "markdown": "---\nit:\n  cta_1:\n    text: \"Attiva IT‑Wallet\"\n    action: \"ioit://itw/discovery/info\"\nen:\n  cta_1:\n    text: \"Start here\"\n    action: \"ioit://itw/discovery/info\"\n---\nGentile utente,\n\na causa di un problema tecnico che ha interessato i nostri sistemi nella giornata di martedì 15 dicembre, potresti avere ottenuto documenti all’interno dell’IT-Wallet che riportano dati non corretti. Il disservizio è stato prontamente risolto e abbiamo già provveduto a revocare gli stessi.\n\nTi invitiamo a eliminare dal tuo IT-Wallet i documenti non più validi e a richiederli nuovamente così da ottenere subito le versioni corrette. Per eliminarli è sufficiente cliccare su **Rimuovi dal Portafoglio**.\n\nCi scusiamo per il disagio e ti ringraziamo della comprensione."
+  }
+}
